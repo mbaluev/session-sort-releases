@@ -1,5 +1,5 @@
 {
-  "min_version": "0.1.0",
+  "min_version": "0.1.1",
   "message": "Вышла новая версия SessionSort. Обновите приложение.",
   "download_url": "https://github.com/mbaluev/session-sort-releases/releases/latest",
   "latest_version": "0.1.1"
