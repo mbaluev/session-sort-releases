@@ -1,6 +1,6 @@
 {
-  "min_version": "0.1.1",
-  "message": "Вышла новая версия SessionSort. Обновите приложение.",
+  "min_version": "0.1.2",
+  "message": "Нужна версия 0.1.2. Исправлено падение при обработке на macOS 14 Sonoma («Бэкенд завершился (SIGABRT)»).",
   "download_url": "https://github.com/mbaluev/session-sort-releases/releases/latest",
-  "latest_version": "0.1.1"
+  "latest_version": "0.1.2"
 }
